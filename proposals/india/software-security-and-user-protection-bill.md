@@ -2,7 +2,7 @@
 
 Status: Citizen draft — not enacted law
 
-Version: 0.1 | Prepared for public consultation, December 2026 | AI-assisted draft; not yet reviewed by legislative counsel.
+Version: 0.1 | Prepared for public consultation, 2026-12-20 | AI-assisted draft; not yet reviewed by legislative counsel.
 
 ## Jurisdiction
 
